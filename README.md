@@ -341,6 +341,27 @@ Explore the notebooks:
 jupyter notebook notebooks/
 ```
 
+## Interactive Dashboard & Visualizations
+
+The project provides multiple ways to interact with the findings:
+
+### 1. Streamlit Dashboard (Local Web App)
+Launch the interactive dashboard to run predictions and view metrics:
+```bash
+streamlit run dashboard.py
+```
+- **KPI Metrics:** Track total churn rate, exposed monthly revenue, active base size, and total recurring charges.
+- **Interactive Cohort Filters:** Drill down into charts (Monthly Charges and Tenure distributions) by Contract Type, Internet Service, and Payment Method.
+- **Real-Time Churn Predictor Simulator:** Inputs customer data to instantly calculate churn probability from both models and classify risk level (Low, Medium, High).
+- **Explainable Drivers:** View the top 3 factors driving that customer's churn risk up or down (calculated from Logistic Regression coefficients).
+
+### 2. Standalone Interactive Plotly Charts
+Open these HTML files directly in your web browser for zoomable, hover-supported interactive visualizations:
+- [Overall Churn Donut Chart](file:///c:/Users/tyagi/Downloads/customer-churn-analysis-main/customer-churn-analysis-main/customer-churn-analytics/reports/figures/plotly_overall_churn.html)
+- [Churn Rate by Contract Bar Chart](file:///c:/Users/tyagi/Downloads/customer-churn-analysis-main/customer-churn-analysis-main/customer-churn-analytics/reports/figures/plotly_churn_by_contract.html)
+- [Monthly Charges Box Plot](file:///c:/Users/tyagi/Downloads/customer-churn-analysis-main/customer-churn-analysis-main/customer-churn-analytics/reports/figures/plotly_monthly_charges.html)
+- [Churn Heatmap (Contract x Tenure)](file:///c:/Users/tyagi/Downloads/customer-churn-analysis-main/customer-churn-analysis-main/customer-churn-analytics/reports/figures/plotly_churn_heatmap.html)
+
 ## Generated Artifacts
 
 - `reports/data_quality_report.md` — data-quality assessment
