@@ -67,7 +67,7 @@ st.markdown(
     }
     </style>
     """,
-    unsafe_allowed_html=True,
+    unsafe_allow_html=True,
 )
 
 
@@ -147,7 +147,7 @@ if nav == "KPIs & Overview":
                 <div class="metric-sub">Active Customer Base</div>
             </div>
             """,
-            unsafe_allowed_html=True,
+            unsafe_allow_html=True,
         )
 
     with col2:
@@ -159,7 +159,7 @@ if nav == "KPIs & Overview":
                 <div class="metric-sub-red">{churn_count:,} Customers Lost</div>
             </div>
             """,
-            unsafe_allowed_html=True,
+            unsafe_allow_html=True,
         )
 
     with col3:
@@ -171,7 +171,7 @@ if nav == "KPIs & Overview":
                 <div class="metric-sub">Total Recurring Charges</div>
             </div>
             """,
-            unsafe_allowed_html=True,
+            unsafe_allow_html=True,
         )
 
     with col4:
@@ -183,7 +183,7 @@ if nav == "KPIs & Overview":
                 <div class="metric-sub-red">{churn_rev_share:.1%} of Monthly Base</div>
             </div>
             """,
-            unsafe_allowed_html=True,
+            unsafe_allow_html=True,
         )
 
     st.markdown("### Base Distribution & Contracts")
@@ -440,7 +440,7 @@ elif nav == "Real-Time Churn Simulator":
                 <span style="color: white; font-size: 20px; font-weight: bold;">{risk_label} ({avg_prob:.1%})</span>
             </div>
             """,
-            unsafe_allowed_html=True,
+            unsafe_allow_html=True,
         )
         st.write(risk_desc)
 
