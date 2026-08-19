@@ -317,10 +317,16 @@ Place the raw dataset at `data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv`
 (see `data/README.md`).
 
 Run the full pipeline (cleaning -> EDA -> churn -> revenue -> segmentation ->
-statistics -> SQL -> charts -> reports):
+statistics -> SQL -> machine learning -> charts -> reports):
 
 ```bash
 python run_analysis.py
+```
+
+Run the interactive Streamlit Dashboard (incorporating KPI metrics, charts, and real-time predictor simulator):
+
+```bash
+streamlit run dashboard.py
 ```
 
 Run the automated test suite:

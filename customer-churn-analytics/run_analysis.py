@@ -349,6 +349,7 @@ def main() -> int:
     print(f"Charts:       {FIGURES_DIR}")
     print(f"SQL database: {DB_PATH}")
     print("Use `pytest tests/` to run the automated test suite.")
+    print("Use `streamlit run dashboard.py` to launch the interactive dashboard.")
     return 0
 
 
